@@ -7,8 +7,8 @@ export default class GridSystem {
         // =============================
         // GRID 3x8
         // =============================
-        this.rows = 3;
-        this.cols = 8;
+        this.rows = 5;
+        this.cols = 9;
 
         // células largas
         this.cellWidth = 105;
